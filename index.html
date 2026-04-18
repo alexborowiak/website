@@ -29,7 +29,7 @@
     <main>
       <section class="hero">
         <div class="hero__content reveal">
-          <p class="eyebrow">Melbourne-based climate scientist &amp; data scientist</p>
+          <p class="eyebrow">Climate &amp; data scientist</p>
           <h1 class="hero__title">
             <span>Alex</span>
             <span>Borowiak</span>
@@ -37,6 +37,13 @@
           <p class="hero__lede">
             Climate scientist focused on the time of emergence of climate change signals and the dynamics of a post-net-zero world. Recently completed a PhD at the University of Melbourne.
           </p>
+
+          <div class="hero__link-row" aria-label="External links">
+            <a class="resume-chip" href="https://github.com/alexborowiak" target="_blank" rel="noreferrer noopener">GitHub</a>
+            <a class="resume-chip" href="https://www.linkedin.com/in/alex-borowiak-6a3b70175/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+            <a class="resume-chip" href="https://orcid.org/0000-0002-0499-7800" target="_blank" rel="noreferrer noopener">ORCID</a>
+            <a class="resume-chip" href="https://weather.science.unimelb.edu.au/" target="_blank" rel="noreferrer noopener">Weather Station</a>
+          </div>
 
           <div class="hero__notes" aria-label="Quick profile summary">
             <article class="hero-note" data-tilt>
@@ -122,12 +129,16 @@
             <span class="tab-button__index">02</span>
             <span class="tab-button__label">Resume</span>
           </button>
-          <button class="tab-button" id="tab-work" role="tab" aria-selected="false" aria-controls="panel-work" data-tab-target="panel-work" tabindex="-1">
+          <button class="tab-button" id="tab-projects" role="tab" aria-selected="false" aria-controls="panel-projects" data-tab-target="panel-projects" tabindex="-1">
             <span class="tab-button__index">03</span>
+            <span class="tab-button__label">Projects</span>
+          </button>
+          <button class="tab-button" id="tab-work" role="tab" aria-selected="false" aria-controls="panel-work" data-tab-target="panel-work" tabindex="-1">
+            <span class="tab-button__index">04</span>
             <span class="tab-button__label">Publications</span>
           </button>
           <button class="tab-button" id="tab-contact" role="tab" aria-selected="false" aria-controls="panel-contact" data-tab-target="panel-contact" tabindex="-1">
-            <span class="tab-button__index">04</span>
+            <span class="tab-button__index">05</span>
             <span class="tab-button__label">Beyond Research</span>
           </button>
         </div>
@@ -145,7 +156,7 @@
                   My recent work has applied detection methods to post-net-zero CO&#8322; scenarios to assess what global and regional temperature changes might look like once emissions cease. I have three published lead-author papers from my PhD and a fourth in review at <em>Nature Reviews Earth and Environment</em>.
                 </p>
                 <p>
-                  Alongside research, I work as a scientific software developer &mdash; most recently building the data pipeline, backend, and front-end for the University of Melbourne's weather station, and previously as a Climate Data Scientist at Jane's Weather.
+                  Alongside research, I work as a scientific software developer &mdash; most recently building the data pipeline, backend, and front-end for the University of Melbourne's weather station. You can view the live site <a href="https://weather.science.unimelb.edu.au/" target="_blank" rel="noreferrer noopener">here</a>. Previously, I worked as a Climate Data Scientist at Jane's Weather.
                 </p>
               </article>
 
@@ -171,9 +182,10 @@
                   <a class="resume-chip" href="mailto:aborowiak@student.unimelb.edu.au">aborowiak@student.unimelb.edu.au</a>
                   <a class="resume-chip" href="tel:+61416128601">+61 416 128 601</a>
                   <span class="resume-chip">Melbourne, Australia</span>
-                  <a class="resume-chip" href="https://scholar.google.com/" target="_blank" rel="noreferrer noopener">Google Scholar</a>
-                  <a class="resume-chip" href="https://github.com/" target="_blank" rel="noreferrer noopener">GitHub</a>
-                  <a class="resume-chip" href="https://www.linkedin.com/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+                  <a class="resume-chip" href="https://github.com/alexborowiak" target="_blank" rel="noreferrer noopener">GitHub</a>
+                  <a class="resume-chip" href="https://www.linkedin.com/in/alex-borowiak-6a3b70175/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+                  <a class="resume-chip" href="https://orcid.org/0000-0002-0499-7800" target="_blank" rel="noreferrer noopener">ORCID</a>
+                  <a class="resume-chip" href="https://weather.science.unimelb.edu.au/" target="_blank" rel="noreferrer noopener">Weather Station</a>
                 </div>
                 <p>
                   Climate scientist with a PhD from the University of Melbourne and several years of professional experience in scientific software, data engineering, and weather data delivery. I work across the full research stack &mdash; from instrument deployment and data ingestion through to statistical analysis, scientific computing on HPC and cloud, and publication.
@@ -374,6 +386,73 @@
             </div>
           </section>
 
+          <section class="tab-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="0" hidden>
+            <div class="panel-grid panel-grid--work">
+              <article class="content-card content-card--wide">
+                <p class="eyebrow">Projects</p>
+                <h3>Software, tools, and public-facing climate work</h3>
+                <p>
+                  Alongside papers, I like building things that people can use: weather data systems, analysis code, research tooling, and public-facing climate communication projects. A few examples:
+                </p>
+              </article>
+
+              <article class="content-card content-card--accent">
+                <p class="eyebrow">Live Infrastructure</p>
+                <h3>University of Melbourne Weather Station</h3>
+                <p>
+                  Built the data pipeline, backend services, API, and front-end for the McCoy Building weather station, from logger ingestion through to the public website and live visual delivery.
+                </p>
+                <div class="pill-row">
+                  <span class="pill">Python</span>
+                  <span class="pill">APIs</span>
+                  <span class="pill">Weather data</span>
+                </div>
+                <p><a class="resume-inline-link" href="https://weather.science.unimelb.edu.au/" target="_blank" rel="noreferrer noopener">View the live site</a></p>
+              </article>
+
+              <article class="content-card">
+                <p class="eyebrow">Open Research Code</p>
+                <h3>Climate analysis on GitHub</h3>
+                <p>
+                  I keep a growing set of repositories for ZECMIP, time of emergence, and rainfall-climate analysis, including the code behind published papers and ongoing methods work.
+                </p>
+                <div class="pill-row">
+                  <span class="pill">Jupyter</span>
+                  <span class="pill">xarray</span>
+                  <span class="pill">Reproducibility</span>
+                </div>
+                <p><a class="resume-inline-link" href="https://github.com/alexborowiak" target="_blank" rel="noreferrer noopener">Browse repositories</a></p>
+              </article>
+
+              <article class="content-card">
+                <p class="eyebrow">Forecast Delivery</p>
+                <h3>Scientific software &amp; pipelines</h3>
+                <p>
+                  My software work spans backend engineering, automated data workflows, forecast delivery, containerised services, and research computing for climate and weather applications.
+                </p>
+                <div class="pill-row">
+                  <span class="pill">Docker</span>
+                  <span class="pill">Automation</span>
+                  <span class="pill">Cloud &amp; HPC</span>
+                </div>
+              </article>
+
+              <article class="content-card content-card--wide">
+                <p class="eyebrow">Interdisciplinary Work</p>
+                <h3>Climate communication, art, and collaboration</h3>
+                <p>
+                  I enjoy projects that connect rigorous climate science with wider audiences, whether that is through public writing, invited talks, interdisciplinary art, or tools that make climate data more accessible.
+                </p>
+                <div class="pill-row">
+                  <span class="pill">Science communication</span>
+                  <span class="pill">Climate art</span>
+                  <span class="pill">Teaching</span>
+                  <span class="pill">Public engagement</span>
+                </div>
+              </article>
+            </div>
+          </section>
+
           <section class="tab-panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work" tabindex="0" hidden>
             <div class="plays-layout">
               <div class="plays-list" id="plays-list" aria-live="polite"></div>
@@ -462,6 +541,10 @@
                   <a class="contact-item" href="mailto:aborowiak@student.unimelb.edu.au">aborowiak@student.unimelb.edu.au</a>
                   <a class="contact-item" href="tel:+61416128601">+61 416 128 601</a>
                   <div class="contact-item">Melbourne, Australia</div>
+                  <a class="contact-item" href="https://github.com/alexborowiak" target="_blank" rel="noreferrer noopener">GitHub</a>
+                  <a class="contact-item" href="https://www.linkedin.com/in/alex-borowiak-6a3b70175/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+                  <a class="contact-item" href="https://orcid.org/0000-0002-0499-7800" target="_blank" rel="noreferrer noopener">ORCID</a>
+                  <a class="contact-item" href="https://weather.science.unimelb.edu.au/" target="_blank" rel="noreferrer noopener">University of Melbourne Weather Station</a>
                 </div>
               </article>
             </div>
