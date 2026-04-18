@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Borowiak | Climate Scientist</title>
+  <meta
+    name="description"
+    content="Alex Borowiak — climate scientist working on the time of emergence of climate change signals, post-net zero dynamics, and scientific software."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-shapes" aria-hidden="true">
+    <span class="ambient-shape ambient-shape--pink"></span>
+    <span class="ambient-shape ambient-shape--green"></span>
+    <span class="ambient-shape ambient-shape--purple"></span>
+    <span class="ambient-shape ambient-shape--yellow"></span>
+    <span class="ambient-shape ambient-shape--ribbon"></span>
+    <span class="ambient-shape ambient-shape--dot-cluster"></span>
+  </div>
+  <div class="page-shell">
+    <main>
+      <section class="hero">
+        <div class="hero__content reveal">
+          <p class="eyebrow">Melbourne-based climate scientist &amp; data scientist</p>
+          <h1 class="hero__title">
+            <span>Alex</span>
+            <span>Borowiak</span>
+          </h1>
+          <p class="hero__lede">
+            Climate scientist focused on the time of emergence of climate change signals and the dynamics of a post-net-zero world. Recently completed a PhD at the University of Melbourne.
+          </p>
+
+          <div class="hero__notes" aria-label="Quick profile summary">
+            <article class="hero-note" data-tilt>
+              <span class="hero-note__label">Work</span>
+              <strong>Climate research, scientific software, weather data infrastructure</strong>
+            </article>
+            <article class="hero-note" data-tilt>
+              <span class="hero-note__label">Study</span>
+              <strong>PhD in Climate Science, University of Melbourne (2021&ndash;2025)</strong>
+            </article>
+            <article class="hero-note" data-tilt>
+              <span class="hero-note__label">Focus</span>
+              <strong>Time of emergence, post-net zero CO&#8322;, detection &amp; attribution</strong>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero__visuals reveal">
+          <figure class="hero__portrait">
+            <img src="images/headshot.jfif" alt="Alex Borowiak" class="hero__portrait-img" />
+            <div class="hero__portrait-content">
+              <span class="eyebrow">Latest paper</span>
+              <h3>Revised estimates of temperature changes under net zero CO&#8322; emissions</h3>
+              <p>npj Climate and Atmospheric Science &middot; 2025</p>
+            </div>
+            <div class="hero__badges" aria-hidden="true">
+              <span class="hero__badge hero__badge--one">Australian rainfall<br> trends</span>
+              <span class="hero__badge hero__badge--two">net zero<br> simulations</span>
+              <span class="hero__badge hero__badge--three">Time of<br>emergence</span>
+              <span class="hero__badge hero__badge--four">Python</span>
+              <span class="hero__badge hero__badge--five">detection</span>
+              <span class="hero__badge hero__badge--six">climate<br>variability</span>
+            </div>
+          </figure>
+
+          <div class="hero__gallery" aria-hidden="true">
+            <figure class="hero__thumb hero__thumb--one">
+              <div class="hero__thumb-content"><strong>5</strong><span>lead-author papers</span></div>
+            </figure>
+            <figure class="hero__thumb hero__thumb--two">
+              <div class="hero__thumb-content"><strong>7</strong><span>co-author papers</span></div>
+            </figure>
+            <figure class="hero__thumb hero__thumb--three">
+              <div class="hero__thumb-content"><strong>8</strong><span>invited talks</span></div>
+            </figure>
+          </div>
+        </div>
+      </section>
+<!-- 
+      <section class="marquee-strip reveal" aria-label="Research themes">
+        <div class="marquee-strip__track">
+          <div class="marquee-strip__group">
+            <span>climate science</span>
+            <span>data science</span>
+            <span>net zero</span>
+            <span>detection &amp; attribution</span>
+            <span>scientific software</span>
+            <span>open research</span>
+          </div>
+          <div class="marquee-strip__group" aria-hidden="true">
+            <span>climate science</span>
+            <span>data science</span>
+            <span>net zero</span>
+            <span>detection &amp; attribution</span>
+            <span>scientific software</span>
+            <span>open research</span>
+          </div>
+        </div>
+      </section> -->
+
+      <section class="profile-tabs reveal" id="profile-tabs">
+        <!-- <div class="section-heading">
+          <p class="eyebrow">Take a wander</p>
+          <h2>Research, publications, and the work beyond the papers.</h2>
+        </div> -->
+
+        <div class="tabs" role="tablist" aria-label="Alex Borowiak portfolio sections">
+          <button class="tab-button is-active" id="tab-about" role="tab" aria-selected="true" aria-controls="panel-about" data-tab-target="panel-about" tabindex="0">
+            <span class="tab-button__index">01</span>
+            <span class="tab-button__label">About</span>
+          </button>
+          <button class="tab-button" id="tab-resume" role="tab" aria-selected="false" aria-controls="panel-resume" data-tab-target="panel-resume" tabindex="-1">
+            <span class="tab-button__index">02</span>
+            <span class="tab-button__label">Resume</span>
+          </button>
+          <button class="tab-button" id="tab-work" role="tab" aria-selected="false" aria-controls="panel-work" data-tab-target="panel-work" tabindex="-1">
+            <span class="tab-button__index">03</span>
+            <span class="tab-button__label">Publications</span>
+          </button>
+          <button class="tab-button" id="tab-contact" role="tab" aria-selected="false" aria-controls="panel-contact" data-tab-target="panel-contact" tabindex="-1">
+            <span class="tab-button__index">04</span>
+            <span class="tab-button__label">Beyond Research</span>
+          </button>
+        </div>
+
+        <div class="tab-panels">
+          <section class="tab-panel is-active" id="panel-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0">
+            <div class="panel-grid panel-grid--about">
+              <article class="content-card content-card--wide">
+                <p class="eyebrow">About</p>
+                <h3>Climate scientist working on detection, net zero, and the limits of what we can know about a changing climate</h3>
+                <p>
+                  I recently completed my PhD in Climate Science at the University of Melbourne, supervised by A/Prof. Andrew King, A/Prof. Josephine Brown, and Prof. Ed Hawkins (University of Reading). My thesis focused on the time of emergence of climate change signals &mdash; how, when, and with what confidence we can detect human-caused climate change against the backdrop of natural variability.
+                </p>
+                <p>
+                  My recent work has applied detection methods to post-net-zero CO&#8322; scenarios to assess what global and regional temperature changes might look like once emissions cease. I have three published lead-author papers from my PhD and a fourth in review at <em>Nature Reviews Earth and Environment</em>.
+                </p>
+                <p>
+                  Alongside research, I work as a scientific software developer &mdash; most recently building the data pipeline, backend, and front-end for the University of Melbourne's weather station, and previously as a Climate Data Scientist at Jane's Weather.
+                </p>
+              </article>
+
+              <article class="content-card content-card--quote">
+                <p class="eyebrow">Approach</p>
+                <h3>Curious, rigorous, and grounded in code that other people can run.</h3>
+              </article>
+
+              <article class="content-card content-card--accent">
+                <p class="eyebrow">Currently</p>
+                <h3>Available for</h3>
+                <p>Climate science research collaborations, data science consulting, scientific software development, and science communication.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="tab-panel" id="panel-resume" role="tabpanel" aria-labelledby="tab-resume" tabindex="0" hidden>
+            <div class="resume-layout">
+              <article class="content-card content-card--wide resume-card">
+                <p class="eyebrow">Resume</p>
+                <h3>Alex Borowiak</h3>
+                <div class="resume-contact-grid">
+                  <a class="resume-chip" href="mailto:aborowiak@student.unimelb.edu.au">aborowiak@student.unimelb.edu.au</a>
+                  <a class="resume-chip" href="tel:+61416128601">+61 416 128 601</a>
+                  <span class="resume-chip">Melbourne, Australia</span>
+                  <a class="resume-chip" href="https://scholar.google.com/" target="_blank" rel="noreferrer noopener">Google Scholar</a>
+                  <a class="resume-chip" href="https://github.com/" target="_blank" rel="noreferrer noopener">GitHub</a>
+                  <a class="resume-chip" href="https://www.linkedin.com/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+                </div>
+                <p>
+                  Climate scientist with a PhD from the University of Melbourne and several years of professional experience in scientific software, data engineering, and weather data delivery. I work across the full research stack &mdash; from instrument deployment and data ingestion through to statistical analysis, scientific computing on HPC and cloud, and publication.
+                </p>
+              </article>
+
+              <div class="resume-columns">
+                <div class="resume-stack">
+                  <article class="content-card resume-card">
+                    <p class="eyebrow">Education</p>
+                    <div class="credit-list">
+                      <div class="credit-item">
+                        <h3>PhD, Climate Science</h3>
+                        <p>University of Melbourne / 2021&ndash;2025</p>
+                        <ul class="resume-points">
+                          <li>Thesis: <em>Emergence and Detection of Climate Change Signals</em>.</li>
+                          <li>Supervisors: A/Prof. Andrew King, A/Prof. Josephine Brown, Prof. Ed Hawkins (University of Reading, UK).</li>
+                          <li>Three accepted lead-author papers and a fourth in review at <em>Nature Reviews Earth and Environment</em>.</li>
+                        </ul>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Master of Climate Science</h3>
+                        <p>University of Melbourne / 2019&ndash;2020 &middot; GPA 89</p>
+                        <ul class="resume-points">
+                          <li>Thesis: <em>The Madden&ndash;Julian Oscillation and Rainfall in Northern Australia</em>.</li>
+                          <li>Supervisors: A/Prof Andrew King and Prof Todd Lane.</li>
+                          <li>Published in <em>Geophysical Research Letters</em>.</li>
+                        </ul>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Bachelor of Science (Atmospheric Science)</h3>
+                        <p>University of Melbourne / 2014&ndash;2018</p>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="content-card resume-card">
+                    <p class="eyebrow">Relevant Work Experience</p>
+                    <div class="credit-list">
+                      <div class="credit-item">
+                        <h3>Research Infrastructure &amp; Technical Lead</h3>
+                        <p>University of Melbourne Weather Station Project / Aug 2025&ndash;present</p>
+                        <ul class="resume-points">
+                          <li>Installed and configured a Campbell Scientific weather station, two pyranometers, and a tipping-bucket rain gauge connected to a data logger.</li>
+                          <li>Programmed the Campbell Scientific data logger to receive and send data via HTTP, and set up secure cross-network data transfer.</li>
+                          <li>Converted the backend from JavaScript to Python; built live weather services with data processing, API endpoints, and HTTP POST ingestion.</li>
+                          <li>Implemented automated web scraping of weather forecasts, maps, and satellite imagery; redesigned the front-end; containerised services with Docker.</li>
+                        </ul>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Climate Data Scientist</h3>
+                        <p>Jane's Weather / 2019&ndash;2023</p>
+                        <ul class="resume-points">
+                          <li>Built weather forecast delivery systems for agriculture and energy customers, focusing on backend engineering in Python and shell.</li>
+                          <li>Automated workflows using Argo, built forecast visualisations, and supported AWS deployments and version control via GitHub.</li>
+                        </ul>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Tutor</h3>
+                        <p>University of Melbourne / 2018&ndash;2025</p>
+                        <ul class="resume-points">
+                          <li>Tutored across first-, second-, and third-year climate and atmospheric science (ATOC30001, ATOC10001, SCIE10005, ATOC30004, ATOC30006).</li>
+                          <li>Lead tutor for multiple subjects, coordinating tutors and leading practicals.</li>
+                          <li>Redesigned tutorials for a large first-year subject (~120 students), improving subject feedback ratings.</li>
+                          <li>Led curriculum-level updates including transitioning multiple subjects from Matlab to Python.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="content-card resume-card">
+                    <p class="eyebrow">Awards &amp; Grants</p>
+                    <div class="credit-list">
+                      <div class="credit-item">
+                        <h3>Research Training Program (RTP) Scholarship</h3>
+                      </div>
+                      <div class="credit-item">
+                        <h3>UoM Centre for Data Science Scholarship</h3>
+                        <p>2024</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>UoM Travel Abroad Scholarship</h3>
+                        <p>2024</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>SGEAS Exemplary Service Award</h3>
+                        <p>2024 and 2025</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>UoM Research Impetus Grant</h3>
+                        <p>Contributor to successful application, 2025</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>UoM Thesis Write-Up Scholarship</h3>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="resume-stack">
+                  <article class="content-card content-card--accent resume-card">
+                    <p class="eyebrow">Technical Skills</p>
+                    <div class="credit-list">
+                      <div class="credit-item">
+                        <h3>Scientific Programming &amp; Data Analysis</h3>
+                        <ul class="resume-points">
+                          <li>Python for climate and Earth system analysis (xarray, NumPy, pandas, SciPy).</li>
+                          <li>Parallel and distributed workflows (dask, multiprocessing).</li>
+                          <li>Performance optimisation (Numba, Cython).</li>
+                          <li>Scientific visualisation (matplotlib, Seaborn).</li>
+                          <li>Command-line climate data processing (CDO).</li>
+                          <li>Web APIs and async HTTP services (FastAPI, httpx, Uvicorn).</li>
+                        </ul>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Statistical Methods</h3>
+                        <ul class="resume-points">
+                          <li>Trend estimation and signal extraction (CEEMDAN, LOWESS).</li>
+                          <li>Large-ensemble analysis.</li>
+                          <li>Hypothesis testing (KS tests, t-tests).</li>
+                          <li>Bootstrapping and permutation methods.</li>
+                        </ul>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Software Engineering &amp; Reproducibility</h3>
+                        <ul class="resume-points">
+                          <li>Git, GitHub, automated testing with pytest.</li>
+                          <li>Workflow automation and Bash scripting.</li>
+                          <li>Containerisation with Docker for reproducible deployment.</li>
+                        </ul>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Computing Infrastructure</h3>
+                        <ul class="resume-points">
+                          <li>High-performance computing environments.</li>
+                          <li>Cloud computing on AWS (S3, EC2).</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="content-card resume-card">
+                    <p class="eyebrow">Invited Talks &amp; Seminars</p>
+                    <div class="credit-list">
+                      <div class="credit-item">
+                        <h3>Workshop on Transient Response to Cumulative Emissions and Zero Emissions Commitment</h3>
+                        <p>Invited presentation, 2025 &mdash; "Significance of ZEC and Measuring Temperature at the Branch Point"</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>ETH Zurich, Switzerland</h3>
+                        <p>Research-visit seminar, 2024 &mdash; "Time of Emergence in Climate Science"</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>ARC Centre of Excellence for Climate Extremes Annual Workshop</h3>
+                        <p>Plenary talk, 2024 &mdash; "The Climate Science Behind Net Zero"</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Australian Climate Council</h3>
+                        <p>Invited talk, 2024 &mdash; "Climate Modelling and the Paris Agreement"</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>University of Exeter, UK</h3>
+                        <p>Research-visit seminar, 2023 &mdash; "Climate Stabilisation Under Net Zero CO&#8322; Emissions"</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Bureau of Meteorology, Australia</h3>
+                        <p>Invited talk, 2023 &mdash; "The Link Between the MJO and Rainfall Trends in Northwest Australia"</p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>University of Reading &amp; Met Office, UK</h3>
+                        <p>Research-visit seminars, 2022 &mdash; "Defining a Stable Climate at the Global and Regional Scales"</p>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="content-card resume-card">
+                    <p class="eyebrow">References</p>
+                    <div class="resume-reference-list">
+                      <div class="credit-item">
+                        <h3>A/Prof Andrew King</h3>
+                        <p>Master's and Principal PhD Supervisor, University of Melbourne</p>
+                        <p><a class="resume-inline-link" href="mailto:andrew.king@unimelb.edu.au">andrew.king@unimelb.edu.au</a></p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>Prof. Ed Hawkins</h3>
+                        <p>PhD Supervisor, University of Reading</p>
+                        <p><a class="resume-inline-link" href="mailto:e.hawkins@reading.ac.uk">e.hawkins@reading.ac.uk</a></p>
+                      </div>
+                      <div class="credit-item">
+                        <h3>A/Prof Josephine Brown</h3>
+                        <p>PhD Supervisor, University of Melbourne</p>
+                        <p><a class="resume-inline-link" href="mailto:josephine.brown@unimelb.edu.au">josephine.brown@unimelb.edu.au</a></p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="tab-panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work" tabindex="0" hidden>
+            <div class="plays-layout">
+              <div class="plays-list" id="plays-list" aria-live="polite"></div>
+
+              <article class="content-card plays-unassigned" id="unassigned-sources">
+                <p class="eyebrow">Co-author publications</p>
+                <h3>Selected papers as a contributing author</h3>
+                <p class="plays-unassigned__note">
+                  Additional publications where I contributed as a co-author. Click through for full text.
+                </p>
+                <ul class="play-link-list" id="unassigned-source-list"></ul>
+              </article>
+            </div>
+          </section>
+
+          <section class="tab-panel" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact" tabindex="0" hidden>
+            <div class="panel-grid panel-grid--about">
+              <article class="content-card content-card--wide">
+                <p class="eyebrow">Beyond Research</p>
+                <h3>Art, science communication, and community</h3>
+                <p>
+                  Outside of papers and code, my work spans climate art, science communication, equity and inclusion advocacy, and community organising. A few of the projects I'm most proud of:
+                </p>
+              </article>
+
+              <article class="content-card content-card--accent">
+                <p class="eyebrow">Climate Art</p>
+                <h3>Plastisphere</h3>
+                <p>An immersive climate-change art installation (2019&ndash;2020) that I co-created with theatre-maker Laura Collins, alongside composer Louis Stevens and film-maker Conor Jamieson. Presented at Adelaide Fringe (Treasury 1860), Melbourne Fringe (Coburg Library), and the Zero Waste Festival (St Kilda Town Hall).</p>
+                <p>I managed production and marketing, ran communications around climate change and plastic pollution, and facilitated recycling workshops with children.</p>
+              </article>
+
+              <article class="content-card">
+                <p class="eyebrow">Theatre Q&amp;A</p>
+                <h3>Cave of Spleen</h3>
+                <p>Answered audience questions on climate science following the public theatre performance and provided dramaturgical advice (2025).</p>
+              </article>
+
+              <article class="content-card content-card--wide">
+                <p class="eyebrow">Science Communication</p>
+                <h3>Writing, briefings, and broadcast</h3>
+                <ul class="resume-points">
+                  <li>Lead author on a University of Melbourne <em>Pursuit</em> article on the MJO and rainfall trends in northwest Australia.</li>
+                  <li>Research featured in <em>Cosmos Magazine</em>.</li>
+                  <li>Invited radio guest, including ABC Radio National.</li>
+                  <li>Contributor to the ARC CoE CLEX net zero briefing note for policymakers.</li>
+                  <li>Co-author of a net zero policy note submitted to Australian Parliament.</li>
+                </ul>
+              </article>
+
+              <article class="content-card">
+                <p class="eyebrow">Equity, Diversity &amp; Inclusion</p>
+                <h3>DEI seminars and committee work</h3>
+                <ul class="resume-points">
+                  <li>Member, AMOS Diversity, Equity and Inclusion Committee (2024&ndash;).</li>
+                  <li>Delivered DEI seminars for CLEX, the SGEAS Department, and the Veterinary School &mdash; on inclusive research and supporting LGBTQIA+ researchers.</li>
+                </ul>
+              </article>
+
+              <article class="content-card content-card--accent">
+                <p class="eyebrow">Community &amp; Service</p>
+                <h3>Building research community</h3>
+                <ul class="resume-points">
+                  <li>Founded and led the ARC CLEX &amp; Weather of the 21st Century Postgrad Statistics Club (2023&ndash;2025).</li>
+                  <li>Co-supervised an Honours student (2024&ndash;2025), providing Python support and research guidance.</li>
+                  <li>Member, ARC CLEX Early Career Research Committee (2023).</li>
+                  <li>Member, SGEAS Graduate Researcher Committee (2023&ndash;).</li>
+                  <li>Reviewed for <em>Geophysical Research Letters</em> (&times;2), <em>npj Climate and Atmospheric Sciences</em>, and <em>iScience</em>.</li>
+                </ul>
+              </article>
+
+              <article class="content-card">
+                <p class="eyebrow">Hackathons</p>
+                <h3>Cross-disciplinary collaboration</h3>
+                <ul class="resume-points">
+                  <li>Fire Weather Hackathon &mdash; School of Forestry and Ecosystems, UoM (2024).</li>
+                  <li>UN Datathon (2024).</li>
+                  <li>High-Resolution Modelling Hackathon (2023).</li>
+                </ul>
+              </article>
+
+              <article class="content-card content-card--wide">
+                <p class="eyebrow">Get in touch</p>
+                <h3>Contact</h3>
+                <div class="contact-list">
+                  <a class="contact-item" href="mailto:aborowiak@student.unimelb.edu.au">aborowiak@student.unimelb.edu.au</a>
+                  <a class="contact-item" href="tel:+61416128601">+61 416 128 601</a>
+                  <div class="contact-item">Melbourne, Australia</div>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal">
+      <p>Alex Borowiak</p>
+      <a href="#top">Back to top</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
